@@ -1,23 +1,23 @@
 # THE BRAVE MANIFESTO
 Kindness, Compassion and Urgency
 
-[ TL;DR: Brave is a mobile app for real-time overdose alerts - bringing help from volunteer responders immediately. It’s an app first and will be developed into a platform in due course. It’s open-source in every sense: the tech, design, focus, ownership and direction will all be determined by the community that grows up around it. Anybody will be able to invest in the organization but you don't need to invest money to be an owner - as a platform coop, if you participate as a user or worker, you are a member, an owner. We want input and feedback from you - please join the community at [www.brave.ly](http://www.brave.ly) ] 
+[ TL;DR: Brave is a mobile app to keep people safe from overdose - bringing help from volunteer responders immediately, whether remotely or in-person. Our flagship, and first, product is an app that will form the primary front-end of a platform - a suite of tools tailored so that there is something that is accessible to everyone, everywhere. It’s open-source in every sense: the tech, design, focus, ownership and direction will all be determined by the community that grows up around it. Anybody will be able to invest in the organization but you don't need to invest money to be an owner - as a platform coop, if you participate as a user or worker, you are a member, an owner. We want input and feedback from you - please join the community at [www.brave.coop](http://www.brave.coop) ] 
 
 [ Notes: 1 - this document used to live on my personal GitHub profile [here](https://github.com/gordonwcasey/brave/wiki) and 2 - another document is tracking more granular updates [here](https://github.com/braveapp/DocsAndFiles/wiki/Brave---where-are-we-now) ]
 
 ## What is Brave?
 
-### A mobile app for real-time overdose alerts
+### A digital safe consumption site
 
-At Brave we are building a community of people around the principles of being kind, of doing good, of helping the person next to you – the app will allow you to offer and ask for help in the event of an overdose. 
+At Brave we are building a community of people around the principles of being kind, of doing good, of helping the person next to you – the platform will provide multiple ways for you to offer and ask for support while at risk of overdose. 
 
-We're starting with a mobile app. It is centered around urgency and location – you will receive an alert requesting your help only if you are nearby when an overdose happens. 
+We're starting with a mobile app that we're calling "Be Safe". If someone is at risk of overdose, the app will find someone in the Brave community to immediately support them remotely through the app - monitoring their health to ensure they don't overdose, and alerting responders if there is.
 
-They are getting help from someone who is already there: you.
+> **We are building a platform to help your neighbour in their time of greatest need, centered around the core principles of urgency and humanity: people that need help Here & Now.**
 
-> **We are building a platform to help your neighbour in their time of greatest need, centered around the core principles of urgency and proximity: people nearby that need help Here & Now.**
+Isn't that the kind of world you want to live in, to help create? Isn't this an idea you'd like to share? We have spent all of our time listening to this community, testing different ideas around the core concept of keeping people from dying from overdose and listening some more. People are dying alone, they don't have access to community, to safe injection sites, to a network of supporters - we want to use technology to help provide that, to bring the community that is ready and willing to those that need it. 
 
-Isn't that the kind of world you want to live in, to help create? Isn't this an idea you'd like to share? The app is very much still in development, and so is the community. We have a pilot being tested by various communities in Vancouver's Downtown Eastside and are sketching out the roadmap to a fully functional version based on the feedback we've been gathering from the community throughout 2017. 
+Beyond the app, we are testing a physical fixed button in supported housing (again, to request support when at risk of overdose, not in the event of an overdose), our engineering team has built a wearable that can determine your respiration rate based on your pulse alone - allowing for non-invasion precise determination of the onset of overdose through a consumer-level product (lots more R&D and testing to go though), an SMS version of the app will be rolled out shortly after our first pilot of the app, a physical in-person overdose response community is being built to respond to any overdoses that we do detect so that people can receive care within seconds, we will integrate with 911 services across the continent and our data will be open and publicly available (and will not contain any personally identifying elements).
 
 ## A Platform of, by and for…
 
@@ -39,14 +39,14 @@ Beneath the Brave app we will also build a platform so that others can build the
 
 Our platform is going to be owned by the people who use it, the people who build it, the people who help it to grow. We are setting up Brave as a platform coop in order to achieve this.
 
-Every time you use it, you will get a share. (Okay, so not exactly 1 share per use, we're still working on this stuff - but the point is, you won't be getting 'reward points', you'll actually be participating in the organisation behind the technology in a real sense.) Every time you upvote the actions of someone else on the platform you will get a share (and so will they). This will all be recorded in real-time and you will be able to hold on to your shares for capital appreciation or for income (dividends) or you can sell them; either back to the company (redeeming the shares) or to a third party.
+Every time you use it, you will get a share. (Not exactly 1 share per use, we're still working on this stuff - but the point is, you won't be getting 'reward points', you'll actually be participating in the organisation behind the technology in a real sense.) Every time you upvote the actions of someone else on the platform you will get a share (and so will they). This will all be recorded in real-time and you will be able to hold on to your shares for capital appreciation or for income (dividends) and in due course you can sell them; either back to the company (redeeming the shares) or to a third party. 
 
 ## Why Give It Away?
 
 Because the value of the platform will be determined by the number of users that participate on it.
 The more it is used, the more valuable it is and the more options we will have to ensure the community is sustainable – we are trying to directly align those interests with the interests of the users.
 
-We believe in the platform cooperativism model and are looking at various tools (primarily FairShares at the outset, but also the blockchain, holochain, hashgraph, holacracy, backfeed and more) to try and ensure that the Brave organization empowers that vision. We have written a little more about [platform coops](http://bit.ly/BravePlatformCoop) separately but the long and short of it is a digital cooperative taken up a level: the organization is owned not just by the workers and members but by all stakeholders, and their level of ownership is dynamic - it changes according to their level of engagement. (But as a cooperative, each member gets one vote, and one vote only, no matter how large or small their number of shares - it's a fundamentally democratic system.)
+We believe in the platform cooperativism model and are looking at various tools (FairShares at the outset, but also the blockchain, holochain, hashgraph, holacracy, backfeed and more) to try and ensure that the Brave organization empowers that vision. We have written a little more about [platform coops](http://bit.ly/BravePlatformCoop) separately but the long and short of it is a digital cooperative taken up a level: the organization is owned not just by the workers and members but by all stakeholders, and their level of ownership is dynamic - it changes according to their level of engagement. (But as a cooperative, each member gets one vote, and one vote only, no matter how large or small their number of shares - it's a fundamentally democratic system.)
 
 Therefore, a community that can drive revenue due to the size of its network is now able to give it away at scale; and that revenue can go directly to the users. (OMG!)
 
@@ -54,7 +54,7 @@ Therefore, a community that can drive revenue due to the size of its network is 
 
 We're completely focused on the overdose epidemic right now. The scale of this problem is literally awful. 
 
-We also think this technology can be used for any "urgent act of kindness" - that's where our thinking for this is centered. 
+We also think this technology can be used for any "urgent act of kindness" - that's where our thinking for this started, that is how we got here. 
 
 It is so frustrating that we can get and pay for a taxi or a pizza within a few minutes just using our phones but if we need help, emergency or just in general, we’re pretty much stuck in the 80’s. (Not for lack of trying - there are lots of great groups working on this problem.) 
 
@@ -68,15 +68,15 @@ We are still, for the most part, using telephones to request emergency assistanc
 
 It struck me that my love of random acts of kindness and my passion to launch a personal emergency app were two sides of the same coin. Both require people to be willing to help a stranger, and to be willing to call on a stranger when in need.
 
-The dream is that use of these features would not only save lives but bring communities and neighbourhoods closer; it could make people - strangers - feel a greater sense of connection and empathy and increase our sense of responsibility to those around us.
+The dream is that use of these features would not only save lives but bring communities and neighbourhoods closer; it could make people - strangers - feel a greater sense of connection and empathy and increase our sense of responsibility to those around us. While Brave is focused very specifically on the overdose crisis we are still realising this dream, of greater resilience within a community, of greater connection between people that currently view each other as the other. 
 
 ## Crowd-funding, Crowd-investing, Crowd-sourcing, Crowd-governance and Transparency
 
 We intend to launch a crowdfunding campaign to fund both the technological development and the legal legwork necessary to move this forward.
 
-The simple functionality of the app itself has already being developed and is about to enter pilot testing but we will need more help and guidance from the community to move forward. 
+Earlier versions of the app itself were developed and tested, and only substantial community engagement has determined our current path. 
 
-Further on we'll need help to build the platform so that others can adapt the core functionality for their own unique use cases (more below). 
+We are currently building the core of the platform so that the other technologies we are working on can sit on top of a common structure, and so that others can develop their own unique use cases (more below). 
 
 And lastly, we're building a normal app but intend to migrate certain functionality onto blockchain based systems in due course - we'll need plenty of help with that too.
 
@@ -90,9 +90,7 @@ All code, internal documents, emails, financials, everything will be publicly av
 
 ## Brave as a Platform 
 
-The intention is to build the Brave app and then build an underlying platform so that, for example, the next hardware alert product could be built with minimal coding or none. 
-
-The quid pro quo being that you have to allow emergency alerts to populate between all apps/systems – so if your product has an app or website, any emergency alerts on any other product must be allowed to generate an alert on yours. (The same would be true for alert apps with unique use cases - minors, animals etc.)
+The intention is to test and then roll out the Brave app ("Be Safe") first and then build the other elements on the same underlying platform so that, for example, the next hardware alert product could be built by a third party and operational within days or weeks with minimal coding or none. 
 
 ## Shares (or Tokens) for All Contributors
 
@@ -104,9 +102,11 @@ Investors of any size will all be treated equally and will be entitled to the sa
 
 ## Money – Please Explain How You Will Make Money
 
-A confession: we don't know. The overdose epidemic is too large a problem for us not to do this work, build what the community is asking for, and see what impact we can have... and then build again. 
+We don't know yet - we have a lot of ideas and some choices to make as to which we'll pursue. We feel that the overdose epidemic is too large a problem for us not to do this work, build what the community is asking for, and see what impact we can have... and that if we allow ourselves to get distracted by the need to identify a sustainable revenue model NOW, we will lose sight of our true objective. 
 
-We need support and will initially be approaching sponsors who believe in the mission and potential impact of this tool, and aren't scared by the lack of a sustainable model at this early stage. 
+We need support and will initially be approaching sponsors who believe in the mission and potential impact of this tool, and aren't scared by the lack of a sustainable model at this early stage.
+
+If Brave can actually have some impact on this problem, we believe that a revenue model will be apparent once the various elements of the platform are in place.   
 
 ## Personally Speaking
 
@@ -117,7 +117,7 @@ These days I wake up with an ache in my stomach - we need to move faster, we nee
 ## Please Help: Get in Touch
 
 Gordon Casey  
-[gordon@brave.ly](mailto:gordon@brave.ly)  
+[gordon@brave.coop](mailto:gordon@brave.coop)  
 [@gordonwcasey](https://twitter.com/gordonwcasey)   
 [https://github.com/braveapp/manifesto/wiki](https://github.com/braveapp/manifesto/wiki)   
-[www.brave.ly](http://www.brave.ly) 
+[www.brave.coop](http://www.brave.coop) 
